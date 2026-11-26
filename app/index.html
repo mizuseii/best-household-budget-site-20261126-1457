@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RumahKas — Anggaran Rumah Tangga Keluarga Prasetyo</title>
+<meta name="description" content="RumahKas: dasbor anggaran rumah tangga — pemasukan, belanja per amplop, target tabungan, tagihan, dan laporan bulanan. Berjalan offline dari file statis.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#/dashboard"><span class="brand-mark">Rk</span> RumahKas</a>
+    <nav aria-label="Navigasi utama">
+      <a href="#/dashboard">Dasbor</a>
+      <a href="#/transactions">Transaksi</a>
+      <a href="#/budget">Anggaran</a>
+      <a href="#/goals">Tabungan</a>
+      <a href="#/bills">Tagihan</a>
+      <a href="#/reports">Laporan</a>
+      <a href="#/methods">Cara Kerja</a>
+    </nav>
+    <label class="month-pick">Bulan
+      <select id="month" aria-label="Pilih bulan">
+        <option value="2026-11" selected>November 2026</option>
+        <option value="2026-10">Oktober 2026</option>
+        <option value="2026-09">September 2026</option>
+      </select>
+    </label>
+  </div>
+</header>
+<main class="wrap" id="view" aria-live="polite"></main>
+<footer class="wrap foot">
+  <p><strong>RumahKas</strong> — anggaran rumah tangga Keluarga Prasetyo, Jakarta. Semua angka dihitung dari catatan transaksi; situs berjalan offline tanpa permintaan jaringan.</p>
+  <p><a href="#/methods">Cara kerja &amp; metode</a> · <a href="#/dashboard">Kembali ke dasbor</a></p>
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
